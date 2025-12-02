@@ -99,9 +99,9 @@ export default function Home() {
   };
 
   return (
-    <>
-      {/* Hero Section */}
-      <section className="text-center mb-24 relative animate-in fade-in zoom-in duration-700">
+    <div className="relative z-20">
+      {/* Hero Section - 애니메이션 클래스 제거 */}
+      <section className="text-center mb-24 relative">
           {/* Background Glow */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-gradient-to-tr from-neon-purple to-neon-pink rounded-full blur-[150px] opacity-20 pointer-events-none animate-pulse"></div>
           
@@ -160,6 +160,6 @@ export default function Home() {
           );
         })}
       </div>
-    </>
+    </div>
   );
 }

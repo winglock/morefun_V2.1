@@ -14,12 +14,12 @@ module.exports = {
       },
       colors: {
         neon: {
-          purple: '#A855F7', // 메인 네온
-          light: '#E9D5FF',  // 하이라이트
-          pink: '#EC4899',   // 포인트 (환락가 느낌)
-          cyan: '#06B6D4',   // 정보/테두리
-          green: '#4ADE80',  // 수익
-          red: '#F87171',    // 손실/위험
+          purple: '#A855F7',
+          light: '#E9D5FF',
+          pink: '#EC4899', // 환락가 느낌 핑크
+          cyan: '#06B6D4',
+          green: '#4ADE80',
+          red: '#F87171',
         }
       },
       animation: {
